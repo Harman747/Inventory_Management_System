@@ -1,12 +1,13 @@
 com\inventory\OrderServlet.class
+com\inventory\DeleteItemServlet.class
 com\inventory\AddItemServlet.class
+com\inventory\OrderItemServlet.class
+com\inventory\EditItemServlet.class
+com\inventory\ViewItemsServlet$Item.class
 com\inventory\ViewItemsUserServlet.class
 com\inventory\ViewItemsUserServlet$Item.class
 com\inventory\LoginServlet.class
 com\inventory\FindItemServlet.class
-com\inventory\OrderItemServlet.class
 com\inventory\ViewItemsServlet.class
 com\inventory\SearchItemServlet.class
-com\inventory\EditItemServlet.class
 com\inventory\DBConnection.class
-com\inventory\ViewItemsServlet$Item.class

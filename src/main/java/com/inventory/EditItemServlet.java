@@ -1,10 +1,7 @@
 package com.inventory;
-
-import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
 import javax.servlet.*;
 import java.io.IOException;
-import java.sql.*;
 
 public class EditItemServlet extends HttpServlet {
   @Override protected void doPost(HttpServletRequest req, HttpServletResponse res)

@@ -4,23 +4,101 @@
 <head>
   <title>All Items</title>
   <style>
-    body { font-family: Arial, sans-serif; padding: 20px; }
-    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
-    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
-    th { background: #f2f2f2; }
-    .top { display:flex; justify-content: space-between; align-items:center; }
-    a.btn { background:#6c2fff; color:#fff; padding:8px 12px; border-radius:8px; text-decoration:none; }
-  </style>
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Section */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #1b3c87;
+    margin: 0;
+}
+
+/* Navigation Buttons */
+.menu-btn, .home-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #1b3c87;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 6px;
+    transition: 0.3s;
+}
+
+.menu-btn:hover, .home-btn:hover {
+    background: #14306b;
+}
+
+/* Home link section */
+.home-section {
+    text-align: right;
+    margin: 10px 0 18px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #1b3c87;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e6e6e6;
+    font-size: 14px;
+}
+
+tr:hover {
+    background: #f0f4ff;
+}
+
+/* No items row */
+td[colspan] {
+    text-align: center;
+    font-weight: bold;
+    color: #666;
+}
+</style>
+
 </head>
 <body>
 <div class="top">
   <h2>Inventory Items</h2>
   <div>
-    <a class="btn" href="employeeHome.jsp">Employee Home</a>
-    <a class="btn" href="addItem.jsp">Add Item</a>
-    <a class="btn" href="editItem.jsp">Edit Item</a>
+    <a class="menu-btn" href="employeeHome.jsp">Employee Home</a>
+    <a class="menu-btn" href="addItem.jsp">Add Item</a>
+    <a class="menu-btn" href="editItem.jsp">Edit Item</a>
   </div>
 </div>
+
+<div class="home-section">
+  <a class="home-btn" href="employeeHome.jsp">⟵ Go to Home Page</a>
+</div>
+
 
 <table>
   <tr><th>ID</th><th>Name</th><th>Price</th><th>Quantity</th></tr>

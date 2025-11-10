@@ -1,10 +1,7 @@
 package com.inventory;
-
-import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
 import javax.servlet.*;
 import java.io.IOException;
-import java.sql.*;
 import java.util.*;
 
 public class ViewItemsServlet extends HttpServlet {
